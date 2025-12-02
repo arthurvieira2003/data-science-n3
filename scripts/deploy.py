@@ -94,8 +94,11 @@ def fazer_predicao(modelo, scaler, novo_dado, feature_names):
     # Normalizar (usando o mesmo scaler do treinamento)
     dados_normalizados = scaler.transform(dados_preparados)
     
+    # Converter para DataFrame para manter nomes das features (evita warnings)
+    dados_normalizados_df = pd.DataFrame(dados_normalizados, columns=feature_names)
+    
     # Fazer predição
-    predicao = modelo.predict(dados_normalizados)[0]
+    predicao = modelo.predict(dados_normalizados_df)[0]
     
     return predicao
 

@@ -46,7 +46,7 @@ cd data-science-n3
 
 2. Instale as dependências:
 ```bash
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 ```
 
 3. Execute os notebooks na ordem:
@@ -55,7 +55,7 @@ pip install -r requirements.txt
 
 4. Para testar o deploy do modelo:
 ```bash
-python scripts/deploy.py
+python3 scripts/deploy.py
 ```
 
 ---
@@ -285,7 +285,7 @@ print(f"Pontuação prevista: {predicao:.2f} pontos")
 
 **Para executar o deploy**:
 ```bash
-python scripts/deploy.py
+python3 scripts/deploy.py
 ```
 
 O script demonstrará o uso do modelo com exemplos de novos alunos, mostrando como o modelo pode ser utilizado na prática para fazer previsões sobre alunos que nunca foram vistos durante o treinamento.
